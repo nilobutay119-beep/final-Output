@@ -1,0 +1,113 @@
+/* Container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f1130, #191970);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form Box — glassy gold style */
+.auth-box {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.15);
+  border-radius: 16px;
+  padding: 2.5rem;
+  width: 380px;
+  text-align: center;
+  color: #f8f8f8;
+  transition: all 0.4s ease;
+}
+
+/* Title and subtitle */
+.auth-box h2 {
+  font-size: 1.8rem;
+  color: #ffd700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+  margin-bottom: 0.5rem;
+}
+
+.auth-box p {
+  color: #c0b47a;
+  margin-bottom: 2rem;
+}
+
+/* Inputs */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-group {
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #f0d98a;
+  font-size: 0.9rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 215, 0, 0.4);
+  background: rgba(20, 20, 40, 0.6);
+  color: #fff;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #ffd700;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+/* Button */
+.auth-btn {
+  background: linear-gradient(90deg, #c6a700, #ffd700, #b8860b);
+  border: none;
+  color: #121212;
+  font-weight: 700;
+  padding: 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.25);
+}
+
+.auth-btn:hover {
+  background: linear-gradient(90deg, #ffde59, #ffcc00);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.45);
+}
+
+/* Switch text */
+.switch-text {
+  margin-top: 1.5rem;
+  color: #d4af37;
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  color: #ffd700;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 4px;
+  transition: color 0.3s ease, text-shadow 0.3s;
+}
+
+.switch-btn:hover {
+  color: #fff8dc;
+  text-shadow: 0 0 6px #ffd700;
+}
